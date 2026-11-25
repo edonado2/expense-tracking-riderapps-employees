@@ -47,8 +47,8 @@ A professional web application for tracking and managing Uber, Lyft, and Didi ri
 
 1. **Clone the repository**
    ```bash
-   git clone <repository-url>
-   cd uber-usage-calculator
+   git clone https://github.com/edonado2/expense-tracking-riderapps-employees.git
+   cd expense-tracking-riderapps-employees
    ```
 
 2. **Install dependencies**
@@ -57,18 +57,14 @@ A professional web application for tracking and managing Uber, Lyft, and Didi ri
    ```
 
 3. **Environment Setup**
-   
-   Create a `.env` file in the `server` directory:
-   ```env
-   PORT=5000
-   JWT_SECRET=your-super-secret-jwt-key-change-this-in-production
-   NODE_ENV=development
-   ```
 
-   Create a `.env` file in the `client` directory:
-   ```env
-   REACT_APP_API_URL=http://localhost:5000/api
+   Copy the tracked templates and fill in your own values:
+   ```bash
+   cp server/.env.example server/.env
+   cp client/.env.example client/.env
    ```
+   Set a strong `JWT_SECRET` in `server/.env`. Add a Google Maps key to
+   `client/.env` if you use the map view. Never commit the filled files.
 
 4. **Start the application**
    ```bash

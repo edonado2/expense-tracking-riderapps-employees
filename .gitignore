@@ -47,3 +47,6 @@ coverage/
 # Netlify/Render local files
 .netlify/
 .render/
+
+# Keep the documented templates
+!**/.env.example
