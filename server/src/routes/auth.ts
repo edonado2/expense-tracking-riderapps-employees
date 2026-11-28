@@ -5,9 +5,9 @@ import { body, validationResult } from 'express-validator';
 import { getDatabase } from '../database/config';
 import { authenticateToken, AuthRequest } from '../middleware/auth';
 import { LoginRequest, RegisterRequest, AuthResponse, User } from '../types';
+import { JWT_SECRET } from '../config/jwt';
 
 const router = express.Router();
-const JWT_SECRET = process.env.JWT_SECRET || 'your-secret-key';
 
 // Login
 router.post('/login', [
