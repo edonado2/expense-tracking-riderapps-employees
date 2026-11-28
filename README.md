@@ -193,3 +193,9 @@ This project is licensed under the MIT License.
 ## Support
 
 For support or questions, please contact the development team or create an issue in the repository.
+
+## What I built and what was hard
+
+I built a TypeScript API with Express, JWT auth, bcrypt hashing, role checks and SQLite migrations. The React client has separate employee and admin views: ride entry, charts and personal summaries for employees, user management and company-wide spending reports for admins. Netlify and Render configs are included.
+
+The hard part was keeping employee routes from exposing other people's rides while admin routes needed the full picture. Rides also came from Uber, Lyft and Didi in different currencies, so the currency service caches exchange rates for five minutes to keep totals consistent without hitting the rate API on every request.
